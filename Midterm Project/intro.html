@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOAY</title>
+    <style>
+        body {
+            background-color: #cccccc;
+            margin: 0;
+            padding: 0;
+        }
+
+        .background {
+            background-image: url("bg1.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            filter: blur(7px);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+        }
+    
+        .center {
+            position: absolute;
+            top: 48%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+        button {
+            padding: 1.5em 5em;
+            font-size: 12px;
+            margin: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            font-weight: 500;
+            color: #000;
+            background-color: #fff;
+            border: none;
+            border-radius: 45px;
+            box-shadow: 0px 8px 15px rgba(175, 57, 57, 0.1);
+            transition: all 0.3s ease 0s;
+            cursor: pointer;
+            outline: none;
+            text-decoration: none; 
+            display: inline-block; 
+            animation: customAni 3s ease 0s 1 normal none;
+        }
+        @keyframes customAni {
+  0% {
+	animation-timing-function: ease-in;
+	opacity: 1;
+	transform: translateY(45px);
+  }
+
+  24% {
+	opacity: 1;
+  }
+
+  40% {
+	animation-timing-function: ease-in;
+	transform: translateY(24px);
+  }
+
+  65% {
+	animation-timing-function: ease-in;
+	transform: translateY(12px);
+  }
+
+  82% {
+	animation-timing-function: ease-in;
+	transform: translateY(6px);
+  }
+
+  93% {
+	animation-timing-function: ease-in;
+	transform: translateY(4px);
+  }
+
+  25%,
+  55%,
+  75%,
+  87% {
+	animation-timing-function: ease-out;
+	transform: translateY(0px);
+  }
+
+  100% {
+	animation-timing-function: ease-out;
+	opacity: 1;
+	transform: translateY(0px);
+  }
+}
+        #b1:hover {
+            background-color: #061e1f;
+            box-shadow: 0px 15px 20px rgba(216, 222, 222, 0.4);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+        svg {
+            font-family: "Lucida Console", "Courier New", monospace;
+	width: 100%; height: 100%;
+    font-weight: bolder;
+}
+svg text {
+	animation: stroke 3s infinite alternate;
+	stroke-width: 2;
+	stroke: #000000;
+	font-size: 95px;
+}
+@keyframes stroke {
+	0%   {
+		fill: rgba(0,0,0,0); stroke: rgba(0,0,0,1);
+		stroke-dashoffset: 25%; stroke-dasharray: 0 50%; stroke-width: 2;
+	}
+	70%  {fill: rgba(0,0,0,0); stroke: rgba(0,0,0,1); }
+	80%  {fill: rgba(0,0,0,0); stroke: rgba(0,0,0,1); stroke-width: 3; }
+	100% {
+		fill: rgba(0,0,0,1); stroke: rgba(0,0,0,0);
+		stroke-dashoffset: -25%; stroke-dasharray: 50% 0; stroke-width: 0;
+	}
+}
+
+        .wrapper {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+            text-align: center;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <svg>
+            <text x="50%" y="50%" dy=".35em" text-anchor="middle">
+                WELCOME 
+            </text>
+        </svg>
+       
+    </div>
+    <div class="background"></div>
+    <div class="content">
+    </div>
+    <div class="center">
+        <button id="b1">READY</a></button>
+        <script>
+       
+            var historyButton = document.getElementById("b1");
+            historyButton.addEventListener("click", function() {
+              
+              window.location.href = "index.html";
+          });
+        </script>
+</body>
+</html>

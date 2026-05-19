@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOAY</title>
+    <style>
+
+        body {
+            background-image: url("bg.jpg");
+            background-color: #cccccc;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            animation: changeBackground 20s infinite ease-in-out; 
+        } 
+
+        @keyframes changeBackground { 
+            0% {
+                background-image: url("bg1.jpg");
+            }
+            25% {
+                background-image: url("bg2.jpg");
+            }
+            50% {
+                background-image: url("bg.jpg");
+            }
+            75% {
+                background-image: url("bg4.jpg");
+            }
+            100% {
+                background-image: url("bg5.jpg");
+            }
+        }
+
+        h1 {
+            margin-top: 25px;
+            margin-left: 40px;
+            text-align: center;
+            font-family: "Lucida Console", "Courier New", monospace;
+            font-size: 70px;
+            font-weight: 900;
+            background: #150EFF;
+            background: radial-gradient(circle farthest-corner at center center, #150EFF 40%, #000000 39%);
+            -webkit-background-clip: text;
+            text-shadow: 4px 4px 6px #000000;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: customAnivibrate 10s ease-in-out 0s infinite alternate-reverse both;
+        }
+
+        .map-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        iframe {
+            width: 800px;
+            height: 600px; 
+        }
+    
+         .center {
+            position: absolute;
+            top: 6%;
+            left: 6%;
+            transform: translate(-50%, -50%);
+            display: grid;
+        }
+
+        button {
+            padding: 1.3em 3em;
+            font-size: 12px;
+            margin: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            font-weight: 500;
+            color: #000;
+            background-color: #fff;
+            border: none;
+            border-radius: 45px;
+            box-shadow: 0px 8px 15px rgba(175, 57, 57, 0.1);
+            transition: all 0.3s ease 0s;
+            cursor: pointer;
+            outline: none;
+            text-decoration: none; 
+            display: inline-block; 
+        }
+        #b1:hover {
+            background-color: #0af6fa;
+            box-shadow: 0px 15px 20px rgba(13, 240, 252, 0.4);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+    </style>
+</head>
+<body>
+    <h1>MAP OF LOAY</h1>
+    <div class="center">
+        <button id="b1">RETURN</a></button>
+        
+    </div>
+    <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62939.16476795141!2d123.97742881311851!3d9.621267809076965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33aa452f1bcc47c9%3A0xbf495eb26559751b!2sLoay%2C%20Bohol!5e0!3m2!1sen!2sph!4v1712066883316!5m2!1sen!2sph" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <script>
+       
+        var historyButton = document.getElementById("b1");
+        historyButton.addEventListener("click", function() {
+          
+          window.location.href = "index.html";
+      });
+    </script>
+</body>
+</html>

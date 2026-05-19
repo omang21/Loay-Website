@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOAY</title>
+    <style>
+
+        body {
+            background-image: url("bg.jpg");
+            background-color: #cccccc;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
+            animation: changeBackground 20s infinite ease-in-out; 
+        } 
+
+        @keyframes changeBackground { 
+            0% {
+                background-image: url("bg1.jpg");
+            }
+            25% {
+                background-image: url("bg2.jpg");
+            }
+            50% {
+                background-image: url("bg.jpg");
+            }
+            75% {
+                background-image: url("bg4.jpg");
+            }
+            100% {
+                background-image: url("bg5.jpg");
+            }
+        }
+
+        h1 {
+            margin-top: 25px;
+            margin-left: 40px;
+            font-family: "Lucida Console", "Courier New", monospace;
+            font-size: 70px;
+            font-weight: 900;
+            background: #150EFF;
+            background: radial-gradient(circle farthest-corner at center center, #150EFF 40%, #000000 39%);
+            -webkit-background-clip: text;
+            text-shadow: 4px 4px 6px #000000;
+            width: 100%;
+            white-space: nowrap;
+            overflow: hidden;
+            animation: customAnivibrate 10s ease-in-out 0s infinite alternate-reverse both;
+        }
+        @keyframes customAnivibrate {
+  0% {
+	transform: translate(0);
+  }
+
+  20% {
+	transform: translate(-2px, 2px);
+  }
+
+  40% {
+	transform: translate(-2px, -2px);
+  }
+
+  60% {
+	transform: translate(2px, 2px);
+  }
+
+  80% {
+	transform: translate(2px, -2px);
+  }
+
+  100% {
+	transform: translate(0);
+  }
+}
+
+.fadeInUp {
+  animation-name: fadeInUp;
+  animation-duration: 1s;
+}
+        .center {
+            position: absolute;
+            top: 45%;
+            left: 10%;
+            transform: translate(-50%, -50%);
+            display: grid;
+        }
+        
+        .center1 {
+            position: absolute;
+            top: 9%;
+            left: 90%;
+            transform: translate(-50%, -50%);
+            display: grid;
+            
+        }
+    
+        button {
+            padding: 1.3em 3em;
+            font-size: 12px;
+            margin: 28px;
+            text-transform: uppercase;
+            letter-spacing: 2.5px;
+            font-weight: 500;
+            color: #000;
+            background-color: #fff;
+            border: none;
+            border-radius: 45px;
+            box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease 0s;
+            cursor: pointer;
+            outline: none;
+            text-decoration: none; 
+            display: inline-block; 
+            animation: customAni1 3s ease 0s 1 normal none;
+        }
+        @keyframes customAni1 {
+  0% {
+	animation-timing-function: ease-in;
+	opacity: 1;
+	transform: translateX(-48px);
+  }
+
+  24% {
+	opacity: 1;
+  }
+
+  40% {
+	animation-timing-function: ease-in;
+	transform: translateX(-26px);
+  }
+
+  65% {
+	animation-timing-function: ease-in;
+	transform: translateX(-13px);
+  }
+
+  82% {
+	animation-timing-function: ease-in;
+	transform: translateX(-6.5px);
+  }
+
+  93% {
+	animation-timing-function: ease-in;
+	transform: translateX(-4px);
+  }
+
+  25%,
+  55%,
+  75%,
+  87%,
+  98% {
+	animation-timing-function: ease-out;
+	transform: translateX(0px);
+  }
+
+  100% {
+	animation-timing-function: ease-out;
+	opacity: 1;
+	transform: translateX(0px);
+  }
+}
+        #b1:hover {
+            background-color: #1884bf;
+            box-shadow: 0px 15px 20px rgb(13 252 46 / 40%);
+            color: #fff;
+            transform: translateY(-7px);
+        
+        }
+
+        #b2:hover {
+            background-color: #13fa0a;
+            box-shadow: 0px 15px 20px rgb(13 252 46 / 40%);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+
+        #b3:hover {
+            background-color: #ff24b6;
+            box-shadow: 0px 15px 20px rgba(252 13 141 / 40%);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+
+        #b4:hover {
+            background-color: #FF7F50;
+            box-shadow: 0px 15px 20px hsl(9, 100%, 64%);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+        #b5:hover {
+            background-color: #eee606;
+            box-shadow: 0px 15px 20px hsl(9, 100%, 64%);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+        #b6:hover {
+            background-color: #0b924e;
+            box-shadow: 0px 15px 20px hsl(171, 92%, 29%);
+            color: #fff;
+            transform: translateY(-7px);
+        }
+
+        button:active {
+            transform: translateY(-1px);
+        }
+        .photo2 {
+            position: absolute;
+    top: 5%;
+    left: 21%;
+    transform: translate(-50%, -50%);
+    animation: customAnivibrate123 10s linear 0s infinite normal both;
+}
+@keyframes customAnivibrate123 {
+  0% {
+	transform: translate(0);
+  }
+
+  20% {
+	transform: translate(-2px, 2px);
+  }
+
+  40% {
+	transform: translate(-2px, -2px);
+  }
+
+  60% {
+	transform: translate(2px, 2px);
+  }
+
+  80% {
+	transform: translate(2px, -2px);
+  }
+
+  100% {
+	transform: translate(0);
+  }
+}
+        .content {
+            position: absolute;
+            margin-top: 20px;
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+            color: #130202;
+            position: absolute;
+            top: 49%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-weight: bolder;
+            text-shadow: 1px -2px 11px rgba(255, 255, 255, 1);
+        }
+    </style>
+</head>
+<body>
+    <h1>MUNICIPALITY OF LOAY</h1>
+    <div class="photo2">
+        <img src="logo2.png" alt="Photo" style="width: auto; height: auto;">
+    </div>
+    <div class="center">
+        <button id="b1">TOURIST SPOT</a></button>
+        <button id="b2">HISTORY</button>
+        <button id="b3">MORE ABOUT LOAY</button>
+        <button id="b6">MAP</button>
+        <button id="b4">ADDITIONAL</button>
+    </div>
+    <div class="center1">
+        <button id="b5">CONTACTS</a></button>
+    </div>
+   
+    </div>
+    <span class="content"></span>
+    <script src="https://cdn.jsdelivr.net/npm/TagCloud@2.2.0/dist/TagCloud.min.js"></script>
+    <script>
+         document.addEventListener('DOMContentLoaded', function() {
+            const myTags = ['Agape', 'Alegria Norte', 'Alegria Sur',
+                'Bonbon', 'Botoc Occidental', 'Botoc Oriental',
+                'Calvario', 'Concepcion', 'Hinawanan',
+                'Las Salinas Norte', 'Las Salinas Sur', 'Palo', 'Poblacion Ibabao', 'Poblacion Ubos', 'Sagnap', 'Tambangan', 'Tangcasan Norte', 'Tangcasan Sur', 'Tayong Occidental', 'Tayong Oriental', 'Tocdog Dacu',
+                'Tocdog Ilaya', 'Villalimmpia', 'Yanangan'
+            ];
+
+            var tagCloud = TagCloud('.content', myTags, {
+                radius: 200,
+                maxSpeed:   'medium',
+                initSpeed: 'medium',
+                direction: 135,
+                keep: true
+            });
+        });
+        var historyButton = document.getElementById("b2");
+        var touristSpotButton = document.getElementById("b1");
+        var moreAboutLoayButton = document.getElementById("b3");
+        var mapButton = document.getElementById("b4");
+        var contactsButton = document.getElementById("b5");
+        var mapsButton = document.getElementById("b6");
+        
+        historyButton.addEventListener("click", function() {
+          
+            window.location.href = "indexhistory.html";
+        });
+
+        touristSpotButton.addEventListener("click", function() {
+           
+            window.location.href = "touristspot.html"; 
+        });
+
+        moreAboutLoayButton.addEventListener("click", function() {
+           
+            window.location.href = "additional.html"; 
+        });
+
+        mapButton.addEventListener("click", function() {
+          
+            window.location.href = "flowerindex.html"; 
+        });
+        contactsButton.addEventListener("click", function() {
+          
+          window.location.href = "contacts.html"; 
+      });
+      mapsButton.addEventListener("click", function() {
+          
+          window.location.href = "maps.html"; 
+      });
+      
+      
+
+    </script>
+</body>
+</html>
